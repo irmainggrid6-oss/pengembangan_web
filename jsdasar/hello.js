@@ -1,0 +1,1 @@
+console.log("hello word!"); //ini adalah hello word pada file js pertama saya

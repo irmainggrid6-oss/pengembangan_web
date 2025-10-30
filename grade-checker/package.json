@@ -1,0 +1,12 @@
+{
+  "name": "grade-checker",
+  "version": "1.0.0",
+  "description": "Program untuk mengecek Grade berdasarkan nilai",
+  "license": "ISC",
+  "author": "",
+  "type": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js"
+  }
+}
