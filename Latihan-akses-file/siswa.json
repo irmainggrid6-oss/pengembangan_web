@@ -1,0 +1,29 @@
+[
+  {
+    "nama": "Liliy",
+    "kelas": "Web",
+    "nilai": [
+      78,
+      92,
+      87
+    ]
+  },
+  {
+    "nama": "Sunflower",
+    "kelas": "Web",
+    "nilai": [
+      98,
+      77,
+      83
+    ]
+  },
+  {
+    "nama": "Mangnolia",
+    "kelas": "web",
+    "nilai": [
+      98,
+      77,
+      68
+    ]
+  }
+]

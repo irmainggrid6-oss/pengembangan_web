@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Tinggi Badan yang Diurutkan</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        #output {
+            border: 1px solid #000;
+            padding: 10px;
+            width: 300px;
+        }
+        h2 {
+            color: navy;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Data Tinggi Badan yang Diurutkan</h2>
+
+    <div id="output">
+        </div>
+
+    <script>
+        // 2. Buat objek tinggi yang menyimpan data nama dan tinggi badan.
+        // Data Awal: Rose: 178 cm, Magnolia: 153 cm, Daisy: 165 cm, Jasmine: 161 cm, Violet: 159 cm
+        const dataTinggi = [
+            { nama: "Rose", tinggi: 178 },
+            { nama: "Magnolia", tinggi: 153 },
+            { nama: "Daisy", tinggi: 165 },
+            { nama: "Jasmine", tinggi: 161 },
+            { nama: "Violet", tinggi: 159 }
+        ];
+
+        // 3. Urutkan array berdasarkan nama menggunakan .sort().
+        // Fungsi sort akan membandingkan string nama (a.nama dan b.nama) untuk pengurutan alfabet (ascending).
+        dataTinggi.sort((a, b) => {
+            if (a.nama < b.nama) {
+                return -1; // a datang sebelum b
+            }
+            if (a.nama > b.nama) {
+                return 1;  // a datang setelah b
+            }
+            return 0;      // tidak ada perubahan
+        });
+
+        // Tampilkan data yang sudah diurutkan (Opsional: untuk konsol)
+        console.log("Data yang sudah diurutkan:", dataTinggi);
+
+
+        // 4. Gunakan perulangan untuk menampilkan data ke halaman web menggunakan innerHTML.
+        const outputElement = document.getElementById('output');
+        let htmlContent = '';
+
+        // Gunakan forEach untuk mengulang setiap objek di array
+        dataTinggi.forEach(orang => {
+            // Bentuk string sesuai format yang diminta: Nama : Tinggi cm
+            htmlContent += `${orang.nama} : ${orang.tinggi} cm<br>`;
+        });
+
+        // Masukkan semua konten yang sudah dibuat ke dalam elemen HTML
+        outputElement.innerHTML = htmlContent;
+
+        // VERIFIKASI HASIL:
+        // Daisy : 165 cm
+        // Jasmine : 161 cm
+        // Magnolia : 153 cm
+        // Rose : 178 cm
+        // Violet : 159 cm
+    </script>
+
+</body>
+</html>

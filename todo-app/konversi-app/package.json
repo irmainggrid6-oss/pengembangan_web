@@ -1,0 +1,8 @@
+{
+    "name": "Calsius ke Fahrenheit",
+    "description": "belajar membuat proyek",
+    "authors": "author",
+    "version": "1.0.0",
+    "main": "index.js",
+    "dependencies": {}
+}
